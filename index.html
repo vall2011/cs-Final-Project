@@ -1,0 +1,141 @@
+<!--
+Name: Allyson Valles Perez
+Date: 6/10/2024
+File name: index.html
+Description: This is the frontend HTML file for the Cooking Unit Converter project. It will contain the structure of the webpage, including the input fields for the user to enter the amount and select the units they want to convert from and to. It will also include a button to perform the conversion and display the result.
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Link to CSS-->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>Cooking Unit Converter</title>
+</head>
+
+<body>
+    <!--Header Section-->
+    <header class="header">
+        <h1>Cooking Unit Converter</h1>
+    </header>
+
+    <!--Introduction Section-->
+    <section class="introduction">
+        <img src="images/bella.JPG" alt="Cooking ingredients on a table" class="intro-image">
+        <p class="introduction-text">Welcome to the Cooking Unit Converter! Use this tool to convert between different cooking units.</p>
+        <ol>
+            <li>Volume Converter: Convert between teaspoons, tablespoons, cups, fluid ounces, milliliters, liters, pints, quarts, and gallons.</li>
+            <li>Weight Converter: Convert between grams, kilograms, ounces, and pounds.</li>
+            <li>Temperature Converter: Convert between Celsius and Fahrenheit.</li>
+        </ol>
+    </section>
+
+    <!--Volume Converter-->
+    
+<section class="converter-card volumeConverter">
+    <h3>Volume Converter</h3>
+
+    <label for="volumeAmount">Amount:</label>
+    <input type="number" id="volumeAmount" min="0" required>
+
+    <div class="unit-row">
+        <label for="volumeFromUnit">From</label>
+        <select id="volumeFromUnit">
+            <option value="teaspoon">Teaspoon</option>
+            <option value="tablespoon">Tablespoon</option>
+            <option value="cup">Cup</option>
+            <option value="fluid_ounce">Fluid Ounce</option>
+            <option value="milliliter">Milliliter</option>
+            <option value="liter">Liter</option>
+            <option value="pint">Pint</option>
+            <option value="quart">Quart</option>
+            <option value="gallon">Gallon</option>
+        </select>
+
+        <span class="to-text">to</span>
+
+        <label for="volumeToUnit" class="sr-only">To</label>
+        <select id="volumeToUnit">
+            <option value="teaspoon">Teaspoon</option>
+            <option value="tablespoon">Tablespoon</option>
+            <option value="cup">Cup</option>
+            <option value="fluid_ounce">Fluid Ounce</option>
+            <option value="milliliter">Milliliter</option>
+            <option value="liter">Liter</option>
+            <option value="pint">Pint</option>
+            <option value="quart">Quart</option>
+            <option value="gallon">Gallon</option>
+        </select>
+    </div>
+
+    <button id="volumeConvertButton">Convert</button>
+    <output id="result"></output>
+    <button id="saveVolumeButton">Save Conversion</button>
+</section>
+
+
+    <!--Weight Converter-->
+    <section class="converter-card weightConverter">
+        <h3>Weight Converter</h3>
+
+        <label for="weightAmount">Amount: </label>
+        <input type="number" id="weightAmount" placeholder="Enter Amount">
+
+        <div class="unit-row">
+            <select id="weightFromUnit">
+                <option value="gram">Gram</option>
+                <option value="kilogram">Kilogram</option>
+                <option value="ounce">Ounce</option>
+                <option value="pound">Pound</option>
+            </select>
+
+            <span id="to-text">to</span>
+
+            <select id="weightToUnit">
+                <option value="gram">Gram</option>
+                <option value="kilogram">Kilogram</option>
+                <option value="ounce">Ounce</option>
+                <option value="pound">Pound</option>
+            </select>
+        </div>
+        <button id="weightConvertButton">Convert</button>
+        <div id="weightResult"></div>
+        <button id="saveWeightButton">Save Conversion</button>
+    </section>
+
+    <!--Temperature Converter-->
+    <section class="converter-card temperatureConverter">
+    
+        <h3>Temperature Converter</h3>
+
+        <label for="tempAmount">Amount: </label>
+        <input type="number" id="tempAmount" placeholder="Enter Amount">
+        
+        <div class="unit-row">
+            <select id="tempFromUnit">
+                <option value="celsius">Celsius</option>
+                <option value="fahrenheit">Fahrenheit</option>
+            </select>
+
+            <span class="to-text">to</span>
+
+            <select id="tempToUnit">
+                <option value="celsius">Celsius</option>
+                <option value="fahrenheit">Fahrenheit</option>
+            </select>
+        </div>
+
+        <button id="tempConvertButton">Convert</button>
+        <div id="tempResult"></div>
+        <button id="saveTempButton">Save Conversion</button>
+
+    </section>
+    <script src="js/converter.js"></script>
+</body>
+
+</html>
